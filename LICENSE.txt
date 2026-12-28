@@ -1,0 +1,18 @@
+John: Free Research Preview License
+
+Copyright (c) 2026 RNH Integrations. All rights reserved.
+
+You may download, install and use John on Macs you own or control, free of charge, for personal or work use.
+
+You may not, without written permission:
+  - copy, modify, translate or create derivative works of John or any part of it;
+  - decompile, disassemble or reverse engineer it, except where the law allows this despite this limit;
+  - redistribute, sell, rent, sublicense or host John, or publish it in another product or service;
+  - remove or change this notice or any other proprietary notice.
+
+John uses open-source components and AI models under their own licenses (see THIRD-PARTY-NOTICES.md).
+Nothing in this license limits your rights under those licenses for those components.
+
+John is a research preview, provided "as is", without warranty of any kind. To the extent the law allows, the
+authors are not liable for any claim, damage or other liability arising from its use. You are responsible for
+what you ask John to do and for the actions you approve.
